@@ -1,0 +1,13 @@
+# Environment
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Private / tool config
+.github/modernize/
+.vscode/
+
+# Company data (not ours to publish)
+data/*.csv
+!data/december_chart_inputs.csv
