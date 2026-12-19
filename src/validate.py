@@ -47,8 +47,8 @@ def main():
     train, test = clean(train, stats), clean(test, stats)
 
     train_outlier = flag_rate_outliers(train)
-    test_outlier = flag_rate_outliers(test, reference=train)
     train = train[~train_outlier]
+    test_outlier = flag_rate_outliers(test, reference=train)
 
     print(f"Train Jan-Aug: {len(train):,} loads after dropping {train_outlier.sum()} outliers")
     print(f"Test  Sep-Oct: {len(test):,} loads, of which {test_outlier.sum()} flagged as outliers")
