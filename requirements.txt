@@ -1,7 +1,7 @@
 matplotlib>=3.8,<4
 numpy>=1.26,<3
 pandas>=2.0,<3
-scikit-learn
-lightgbm
-jupyter
-ipykernel
+scikit-learn==1.10.0
+lightgbm==4.7.0
+jupyter==1.1.1
+ipykernel==7.4.0
