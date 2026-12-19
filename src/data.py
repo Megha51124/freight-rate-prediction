@@ -5,7 +5,6 @@ import numpy as np
 import pandas as pd
 
 DATA_DIR = Path(__file__).resolve().parents[1] / "data"
-COORD_COLS = ["pickup_lat", "pickup_lon", "delivery_lat", "delivery_lon"]
 
 
 def load_csv(name):
@@ -52,7 +51,8 @@ def clean(df, stats):
     out["weight"] = out["weight"].abs()
     out["weight"] = out["weight"].fillna(out["equipment"].map(stats["weight_median"]))
 
-    # market_index: missing (or absent, for December) -> that date's average
+    # market_index: missing (or absent, for December) -> that date's average.
+    # Kept for the comparisons in train.py; the final model does not use it.
     if "market_index" not in out:
         out["market_index"] = np.nan
     daily = out["date"].map(stats["daily_market_index"])

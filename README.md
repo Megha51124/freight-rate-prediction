@@ -46,6 +46,9 @@ python src/predict.py
 
 # 5. Check the output files and draw the December chart
 python score.py --predictions validation_predictions.csv --december-predictions data/december_chart_inputs.csv
+
+# 6. (Optional) Print every supporting figure quoted in the report (read-only, about 40 s)
+python src/report_numbers.py
 ```
 
 Step 4 writes `validation_predictions.csv` (`load_id,predicted_rate`) and fills the `predicted_rate` column of
