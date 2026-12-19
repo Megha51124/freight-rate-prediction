@@ -11,3 +11,4 @@ __pycache__/
 # Company data (not ours to publish)
 data/*.csv
 !data/december_chart_inputs.csv
+*.pdf
